@@ -26,6 +26,6 @@
   },
   "homepage": "https://github.com/quachduyy/proto-to-swagger-deref#readme",
   "dependencies": {
-    "json-schema-ref-parser": "^7.1.2"
+    "json-schema-ref-parser": "^9.0.9"
   }
 }
